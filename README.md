@@ -26,7 +26,7 @@ Desenvolvendo soluções para a web, explorando novas tecnologias e aberta a opo
 
 <div align="center">
 
-🏅 **Trailhead Double Ranger**  
+🏅🏅 **Trailhead Double Ranger**  
 🤖 **Agentblazer Champion '26**
 
 Salesforce • Flow • Apex • LWC • Agentforce • Slack
